@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokala iswarya | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+
+        body {
+            font-family:  sans-serif;
+            background: #0b1020;
+            color: white;
+        }
+
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 9%;
+            background: #11182b;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 10%;
+            gap: 40px;
+        }
+
+        .hero-text {
+            max-width: 650px;
+        }
+
+        .hero-text h3 {
+            color: #a78bfa;
+            font-size: 22px;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            margin: 15px 0;
+        }
+
+        .hero-text h2 {
+            font-size: 30px;
+            color: #38bdf8;
+        }
+
+        .hero-text p {
+            color: #b7c0d4;
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 28px;
+            background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 25px #8b5cf6;
+        }
+
+        .profile {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 90px;
+            font-weight: bold;
+            box-shadow: 0 0 50px #6d5ce7;
+        }
+
+      
+        section {
+            padding: 80px 10%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .heading span {
+            color: #a78bfa;
+        }
+
+        .about p {
+            text-align: center;
+            color: #b7c0d4;
+            line-height: 2;
+            max-width: 800px;
+            margin: auto;
+        }
+
+      
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .skill {
+            background: #151e33;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #293650;
+            
+           
+        }
+
+        .skill:hover {
+            transform: translateY(-10px);
+            border-color: #a78bfa;
+        }
+
+        .skill h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+       
+        .education-card {
+            background: #151e33;
+            padding: 30px;
+            border-left: 4px solid #a78bfa;
+            border-radius: 10px;
+            max-width: 650px;
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+        .education-card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+       
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project {
+            background: #151e33;
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-8px);
+        }
+
+        .project h3 {
+            color: #a78bfa;
+            margin-bottom: 15px;
+        }
+
+        .project p {
+            color: #b7c0d4;
+            line-height: 1.7;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #b7c0d4;
+            margin: 15px;
+        }
+
+        footer {
+            background: #11182b;
+            text-align: center;
+            padding: 25px;
+            color: #b7c0d4;
+        }
+
+      
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav ul {
+                gap: 13px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 38px;
+            }
+
+            .profile {
+                width: 200px;
+                height: 200px;
+            }
+
+            .skills-container,
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Ishu.</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h3>Hello, I'm</h3>
+            <h1>Pokala iswarya</h1>
+            <h2>Future AI Engineer</h2>
+            <p>
+                I am a Computer Science Engineering student
+                passionate about technology, programming,
+                web development and Artificial Intelligence.
+                I love learning new things and creating
+                innovative projects.
+            </p>
+            <a href="#about" class="btn">Explore My Portfolio</a>
+        </div>
+
+        <div class="profile">I</div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <p>
+            I am a B.Tech Computer Science Engineering student
+            with a strong interest in Artificial Intelligence
+            and software development. I have basic knowledge
+            of Python, HTML and CSS. I am a quick learner who
+            enjoys solving problems, exploring new technologies
+            and developing creative solutions.
+        </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2 class="heading">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>B.Tech – Computer Science Engineering</h3>
+            <p>I am Currently Pursuing my B.Tech in Dr.RVR NRI UNIVERSITY</p>
+            <p>Interested in Artificial Intelligence and Programming</p>
+        </div>
+        <div class="education-card">
+            <h3>Intermediate – MPC</h3>
+            <p>I have completet MY intermediate in NRI JUNIOR COLLEGE</p>
+            <p>in vijayawada bhavanipuram with the percentage 85%</p>
+        </div>
+         <div class="education-card">
+            <h3>Schooling</h3>
+            <p>I have completet MY schooling in T.T.I.A.A ENGLISH</p>
+            <p>MEDIAM HIGH SCHOOL vijayadawada</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill">
+                <h3>Python</h3>
+                <p>Programming fundamentals and problem solving.</p>
+            </div>
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Creating structured and meaningful webpages.</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Designing beautiful and responsive websites.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+            <div class="project">
+                <h3>Student Connect</h3>
+                <p>
+                    A student networking platform designed
+                    to connect students, share study materials,
+                    communicate and explore college events.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Web Development Projects</h3>
+                <p>
+                    Creative websites developed using
+                    HTML and CSS with modern layouts,
+                    colors and responsive designs.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <p>Let's connect and create something amazing!</p>
+        <p>Email: pokalaiswarya@gmail.com</p>
+        <a href="mailto:your-email@example.com" class="btn">
+            Contact Me
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Pokala iswarya| All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
